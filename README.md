@@ -6,9 +6,11 @@
 > failures and kernel panics are expected; please do not open issues for them.
 > The upstream sheng text below is stale.
 
-The cupid port this firmware serves targets **iOS 26.5.2 (23F84)**. See
-[why iOS 26, not iOS 27](https://github.com/obaosp/UniXNU-cupid#why-ios-26-not-ios-27)
-for the 24A446/13432 mismatch that caused the switch.
+The cupid port this firmware serves targets **iOS 27.0.1 (24A446)**. The port
+reached the userland handoff (SystemOS/Data mounts, launchd exec) before
+development paused when the device was sold; see the
+[handover](https://github.com/obaosp/UniXNU-cupid/blob/main/docs/HANDOVER.md)
+for the final state and remaining work.
 
 # uefi-sheng
 
